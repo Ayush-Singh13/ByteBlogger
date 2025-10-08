@@ -1,0 +1,405 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\project\\codePulse\\API\\CodePlus.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|c:\\project\\codepulse\\api\\codeplus.api\\codeplus.api\\controllers\\blogpostscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|solutionrelative:codeplus.api\\controllers\\blogpostscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|c:\\project\\codepulse\\api\\codeplus.api\\codeplus.api\\repositories\\implementation\\blogpostrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|solutionrelative:codeplus.api\\repositories\\implementation\\blogpostrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|c:\\project\\codepulse\\api\\codeplus.api\\codeplus.api\\repositories\\interface\\iblogpostrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|solutionrelative:codeplus.api\\repositories\\interface\\iblogpostrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|c:\\project\\codepulse\\api\\codeplus.api\\codeplus.api\\controllers\\imagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|solutionrelative:codeplus.api\\controllers\\imagescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|c:\\project\\codepulse\\api\\codeplus.api\\codeplus.api\\repositories\\implementation\\imagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|solutionrelative:codeplus.api\\repositories\\implementation\\imagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|c:\\project\\codepulse\\api\\codeplus.api\\codeplus.api\\repositories\\interface\\iimagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|solutionrelative:codeplus.api\\repositories\\interface\\iimagerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|c:\\project\\codepulse\\api\\codeplus.api\\codeplus.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|solutionrelative:codeplus.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|c:\\project\\codepulse\\api\\codeplus.api\\codeplus.api\\models\\dto\\uploadimagerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|solutionrelative:codeplus.api\\models\\dto\\uploadimagerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|c:\\project\\codepulse\\api\\codeplus.api\\codeplus.api\\models\\dto\\updateblogpostrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|solutionrelative:codeplus.api\\models\\dto\\updateblogpostrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|c:\\project\\codepulse\\api\\codeplus.api\\codeplus.api\\models\\dto\\blogimagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|solutionrelative:codeplus.api\\models\\dto\\blogimagedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|c:\\project\\codepulse\\api\\codeplus.api\\codeplus.api\\models\\domain\\blogimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|solutionrelative:codeplus.api\\models\\domain\\blogimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|c:\\project\\codepulse\\api\\codeplus.api\\codeplus.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|solutionrelative:codeplus.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|c:\\project\\codepulse\\api\\codeplus.api\\codeplus.api\\models\\dto\\createblogpostrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|solutionrelative:codeplus.api\\models\\dto\\createblogpostrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|c:\\project\\codepulse\\api\\codeplus.api\\codeplus.api\\models\\dto\\blogpostdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|solutionrelative:codeplus.api\\models\\dto\\blogpostdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|c:\\project\\codepulse\\api\\codeplus.api\\codeplus.api\\models\\domain\\blogpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|solutionrelative:codeplus.api\\models\\domain\\blogpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|c:\\project\\codepulse\\api\\codeplus.api\\codeplus.api\\models\\dto\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|solutionrelative:codeplus.api\\models\\dto\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|c:\\project\\codepulse\\api\\codeplus.api\\codeplus.api\\migrations\\20250918181753_add relationships.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|solutionrelative:codeplus.api\\migrations\\20250918181753_add relationships.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|c:\\project\\codepulse\\api\\codeplus.api\\codeplus.api\\models\\domain\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|solutionrelative:codeplus.api\\models\\domain\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|c:\\project\\codepulse\\api\\codeplus.api\\codeplus.api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|solutionrelative:codeplus.api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|c:\\project\\codepulse\\api\\codeplus.api\\codeplus.api\\repositories\\implementation\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|solutionrelative:codeplus.api\\repositories\\implementation\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|c:\\project\\codepulse\\api\\codeplus.api\\codeplus.api\\repositories\\interface\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|solutionrelative:codeplus.api\\repositories\\interface\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|c:\\project\\codepulse\\api\\codeplus.api\\codeplus.api\\models\\dto\\updatecategoryrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|solutionrelative:codeplus.api\\models\\dto\\updatecategoryrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|c:\\project\\codepulse\\api\\codeplus.api\\codeplus.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|solutionrelative:codeplus.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|c:\\project\\codepulse\\api\\codeplus.api\\codeplus.api\\migrations\\20251004034649_adding blogimage domain model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE1D528A-B246-4691-9310-140EB64B285F}|CodePlus.API\\CodePlus.API.csproj|solutionrelative:codeplus.api\\migrations\\20251004034649_adding blogimage domain model.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BlogPostRepository.cs",
+              "DocumentMoniker": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Repositories\\Implementation\\BlogPostRepository.cs",
+              "RelativeDocumentMoniker": "CodePlus.API\\Repositories\\Implementation\\BlogPostRepository.cs",
+              "ToolTip": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Repositories\\Implementation\\BlogPostRepository.cs",
+              "RelativeToolTip": "CodePlus.API\\Repositories\\Implementation\\BlogPostRepository.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAkwC0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T05:06:34.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BlogPostsController.cs",
+              "DocumentMoniker": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Controllers\\BlogPostsController.cs",
+              "RelativeDocumentMoniker": "CodePlus.API\\Controllers\\BlogPostsController.cs",
+              "ToolTip": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Controllers\\BlogPostsController.cs",
+              "RelativeToolTip": "CodePlus.API\\Controllers\\BlogPostsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T04:53:09.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IBlogPostRepository.cs",
+              "DocumentMoniker": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Repositories\\Interface\\IBlogPostRepository.cs",
+              "RelativeDocumentMoniker": "CodePlus.API\\Repositories\\Interface\\IBlogPostRepository.cs",
+              "ToolTip": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Repositories\\Interface\\IBlogPostRepository.cs",
+              "RelativeToolTip": "CodePlus.API\\Repositories\\Interface\\IBlogPostRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T17:20:37.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ImagesController.cs",
+              "DocumentMoniker": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Controllers\\ImagesController.cs",
+              "RelativeDocumentMoniker": "CodePlus.API\\Controllers\\ImagesController.cs",
+              "ToolTip": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Controllers\\ImagesController.cs",
+              "RelativeToolTip": "CodePlus.API\\Controllers\\ImagesController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAswCkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T03:49:22.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ImageRepository.cs",
+              "DocumentMoniker": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Repositories\\Implementation\\ImageRepository.cs",
+              "RelativeDocumentMoniker": "CodePlus.API\\Repositories\\Implementation\\ImageRepository.cs",
+              "ToolTip": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Repositories\\Implementation\\ImageRepository.cs",
+              "RelativeToolTip": "CodePlus.API\\Repositories\\Implementation\\ImageRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAwBYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T04:40:18.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IImageRepository.cs",
+              "DocumentMoniker": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Repositories\\Interface\\IImageRepository.cs",
+              "RelativeDocumentMoniker": "CodePlus.API\\Repositories\\Interface\\IImageRepository.cs",
+              "ToolTip": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Repositories\\Interface\\IImageRepository.cs",
+              "RelativeToolTip": "CodePlus.API\\Repositories\\Interface\\IImageRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T04:37:59.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Program.cs",
+              "RelativeDocumentMoniker": "CodePlus.API\\Program.cs",
+              "ToolTip": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Program.cs",
+              "RelativeToolTip": "CodePlus.API\\Program.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAAACoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T20:02:26.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UploadImageRequest.cs",
+              "DocumentMoniker": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Models\\DTO\\UploadImageRequest.cs",
+              "RelativeDocumentMoniker": "CodePlus.API\\Models\\DTO\\UploadImageRequest.cs",
+              "ToolTip": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Models\\DTO\\UploadImageRequest.cs",
+              "RelativeToolTip": "CodePlus.API\\Models\\DTO\\UploadImageRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T06:08:55.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BlogImageDto.cs",
+              "DocumentMoniker": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Models\\DTO\\BlogImageDto.cs",
+              "RelativeDocumentMoniker": "CodePlus.API\\Models\\DTO\\BlogImageDto.cs",
+              "ToolTip": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Models\\DTO\\BlogImageDto.cs",
+              "RelativeToolTip": "CodePlus.API\\Models\\DTO\\BlogImageDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T05:42:18.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UpdateBlogPostRequestDto.cs",
+              "DocumentMoniker": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Models\\DTO\\UpdateBlogPostRequestDto.cs",
+              "RelativeDocumentMoniker": "CodePlus.API\\Models\\DTO\\UpdateBlogPostRequestDto.cs",
+              "ToolTip": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Models\\DTO\\UpdateBlogPostRequestDto.cs",
+              "RelativeToolTip": "CodePlus.API\\Models\\DTO\\UpdateBlogPostRequestDto.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAUwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T20:09:27.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BlogImage.cs",
+              "DocumentMoniker": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Models\\Domain\\BlogImage.cs",
+              "RelativeDocumentMoniker": "CodePlus.API\\Models\\Domain\\BlogImage.cs",
+              "ToolTip": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Models\\Domain\\BlogImage.cs",
+              "RelativeToolTip": "CodePlus.API\\Models\\Domain\\BlogImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T03:42:22.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20251004034649_Adding BlogImage Domain Model.cs",
+              "DocumentMoniker": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Migrations\\20251004034649_Adding BlogImage Domain Model.cs",
+              "RelativeDocumentMoniker": "CodePlus.API\\Migrations\\20251004034649_Adding BlogImage Domain Model.cs",
+              "ToolTip": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Migrations\\20251004034649_Adding BlogImage Domain Model.cs",
+              "RelativeToolTip": "CodePlus.API\\Migrations\\20251004034649_Adding BlogImage Domain Model.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-04T03:46:49.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "CodePlus.API\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "CodePlus.API\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwAsAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T19:27:39.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CreateBlogPostRequestDto.cs",
+              "DocumentMoniker": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Models\\DTO\\CreateBlogPostRequestDto.cs",
+              "RelativeDocumentMoniker": "CodePlus.API\\Models\\DTO\\CreateBlogPostRequestDto.cs",
+              "ToolTip": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Models\\DTO\\CreateBlogPostRequestDto.cs",
+              "RelativeToolTip": "CodePlus.API\\Models\\DTO\\CreateBlogPostRequestDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T04:54:14.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BlogPostDto.cs",
+              "DocumentMoniker": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Models\\DTO\\BlogPostDto.cs",
+              "RelativeDocumentMoniker": "CodePlus.API\\Models\\DTO\\BlogPostDto.cs",
+              "ToolTip": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Models\\DTO\\BlogPostDto.cs",
+              "RelativeToolTip": "CodePlus.API\\Models\\DTO\\BlogPostDto.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA5wA4AAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T05:27:02.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BlogPost.cs",
+              "DocumentMoniker": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Models\\Domain\\BlogPost.cs",
+              "RelativeDocumentMoniker": "CodePlus.API\\Models\\Domain\\BlogPost.cs",
+              "ToolTip": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Models\\Domain\\BlogPost.cs",
+              "RelativeToolTip": "CodePlus.API\\Models\\Domain\\BlogPost.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA5wA0AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T18:48:09.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CategoryDto.cs",
+              "DocumentMoniker": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Models\\DTO\\CategoryDto.cs",
+              "RelativeDocumentMoniker": "CodePlus.API\\Models\\DTO\\CategoryDto.cs",
+              "ToolTip": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Models\\DTO\\CategoryDto.cs",
+              "RelativeToolTip": "CodePlus.API\\Models\\DTO\\CategoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T18:24:14.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20250918181753_Add Relationships.cs",
+              "DocumentMoniker": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Migrations\\20250918181753_Add Relationships.cs",
+              "RelativeDocumentMoniker": "CodePlus.API\\Migrations\\20250918181753_Add Relationships.cs",
+              "ToolTip": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Migrations\\20250918181753_Add Relationships.cs",
+              "RelativeToolTip": "CodePlus.API\\Migrations\\20250918181753_Add Relationships.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T18:17:53.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Models\\Domain\\Category.cs",
+              "RelativeDocumentMoniker": "CodePlus.API\\Models\\Domain\\Category.cs",
+              "ToolTip": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Models\\Domain\\Category.cs",
+              "RelativeToolTip": "CodePlus.API\\Models\\Domain\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T17:14:47.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "CodePlus.API\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "CodePlus.API\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAgwHgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T20:33:12.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Repositories\\Interface\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "CodePlus.API\\Repositories\\Interface\\ICategoryRepository.cs",
+              "ToolTip": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Repositories\\Interface\\ICategoryRepository.cs",
+              "RelativeToolTip": "CodePlus.API\\Repositories\\Interface\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T19:19:13.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Repositories\\Implementation\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "CodePlus.API\\Repositories\\Implementation\\CategoryRepository.cs",
+              "ToolTip": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Repositories\\Implementation\\CategoryRepository.cs",
+              "RelativeToolTip": "CodePlus.API\\Repositories\\Implementation\\CategoryRepository.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T19:52:51.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UpdateCategoryRequestDto.cs",
+              "DocumentMoniker": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Models\\DTO\\UpdateCategoryRequestDto.cs",
+              "RelativeDocumentMoniker": "CodePlus.API\\Models\\DTO\\UpdateCategoryRequestDto.cs",
+              "ToolTip": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\Models\\DTO\\UpdateCategoryRequestDto.cs",
+              "RelativeToolTip": "CodePlus.API\\Models\\DTO\\UpdateCategoryRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-10T19:47:47.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\appsettings.json",
+              "RelativeDocumentMoniker": "CodePlus.API\\appsettings.json",
+              "ToolTip": "C:\\project\\codePulse\\API\\CodePlus.API\\CodePlus.API\\appsettings.json",
+              "RelativeToolTip": "CodePlus.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-27T19:51:09.161Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

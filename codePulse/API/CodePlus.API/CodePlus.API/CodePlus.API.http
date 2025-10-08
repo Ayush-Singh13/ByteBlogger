@@ -1,0 +1,6 @@
+@CodePlus.API_HostAddress = http://localhost:5225
+
+GET {{CodePlus.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
